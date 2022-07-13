@@ -1,0 +1,9 @@
+Welcome to the tableau-sales-dashboard wiki!
+
+The source of dataset used for the sales dashboard - LinkedIN (Tableau Essentials Training by Curt Frye)
+
+[LinkedIn training](https://www.linkedin.com/learning/tableau-essential-training-13964003?u=58256457)
+
+The design layout below formed the basis of the dashboard development
+
+![Sales Dashboard Design Layout](https://drive.google.com/drive/folders/1M203ZPp13ild99bL47LA_ngvfxwf7RVD)
