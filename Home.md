@@ -6,4 +6,4 @@ The source of dataset used for the sales dashboard - LinkedIN (Tableau Essential
 
 The design layout below formed the basis of the dashboard development
 
-![Sales Dashboard Design Layout](https://drive.google.com/drive/folders/1M203ZPp13ild99bL47LA_ngvfxwf7RVD)
+![Sales Dashboard Design Layout](https://drive.google.com/file/d/1aJN9MpKiCiFHpINr2LQeZySfMLjhmJl0/view?usp=sharing)
